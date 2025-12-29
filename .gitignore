@@ -1,0 +1,32 @@
+# --- Environment & API Keys ---
+.env
+.env.local
+.env.dev
+.env.prod
+
+# --- Python & Environment ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# --- Project Specific Data ---
+# We ignore input/output files to keep the repo clean. 
+# You can manually add specific samples if needed.
+data/input/*
+data/output/*
+!data/input/.gitkeep
+!data/output/.gitkeep
+
+# --- IDEs & OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
+logs/
